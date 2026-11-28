@@ -1,0 +1,12 @@
+{
+  "name": "Mi Ruta — Planificador de viaje",
+  "short_name": "Mi Ruta",
+  "description": "Organiza lugares y crea itinerarios diarios para tu viaje.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f1",
+  "theme_color": "#174f45",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
