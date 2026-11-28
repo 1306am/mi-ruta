@@ -1,6 +1,10 @@
 # Mi Ruta
 
-Planificador web móvil para organizar un viaje por días. Esta primera versión incluye Londres y Brujas como ejemplo y permite:
+Planificador web móvil para organizar un viaje por días.
+
+**Aplicación:** https://1306am.github.io/mi-ruta/
+
+Esta primera versión incluye Londres y Brujas como ejemplo y permite:
 
 - configurar fechas por ciudad;
 - guardar lugares por categoría, prioridad y duración;
